@@ -1,0 +1,3 @@
+https://www.pawww.shop/
+{'stage': 'Fotos em órbitas com entrada elástica e seleção entre cães e gatos.', 'source': 'Colisão, carregamento animado e entrada de produtos', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [2253275, 1805164, 1108099], 'progress': 'entrada 1.1s, seleção manual por botão', 'catalog': 'B', 'applied': 'B'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/marley-pet-3-taubate/motion. 

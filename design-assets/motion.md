@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Fotos em órbitas com entrada elástica e seleção entre cães e gatos. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

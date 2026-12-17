@@ -1,0 +1,1 @@
+Display / Body · Varela Round, Nunito Sans · tokens em config-tailwind. Botões e cabeçalho em apps/web/src/app.

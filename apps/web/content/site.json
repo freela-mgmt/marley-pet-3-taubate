@@ -1,0 +1,27 @@
+{
+  "brand": "Marley",
+  "sub": "Pet Shop 3",
+  "title": "Seu pet vai|adorar.",
+  "desc": "Um pet shop na Esplanada Independência para quem divide a casa com patas e pelos.",
+  "cta": "Consultar produtos",
+  "section": "Para o seu melhor amigo",
+  "items": [
+    [
+      "Para cães",
+      "Conte o porte e a idade do seu cão e pergunte pelos produtos disponíveis."
+    ],
+    [
+      "Para gatos",
+      "Procura um item específico? Envie a marca ou uma foto para conferir o estoque."
+    ],
+    [
+      "Lista de compras",
+      "Mande a sua lista pelo WhatsApp e confirme o que tem na loja antes de sair."
+    ]
+  ],
+  "address": "Av. Haroldo Mattos, 610 - Esplanada Independência, Taubaté - SP, 12040-670",
+  "number": "5512982140226",
+  "name": "Marley Pet shop 3",
+  "slug": "marley-pet-3-taubate",
+  "mode": "B"
+}
